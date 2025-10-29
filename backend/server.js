@@ -12,10 +12,10 @@ app.use(express.json());
 
 // Database connection
 const dbConfig = {
-  host: process.env.DB_HOST || 'localhost',
-  user: process.env.DB_USER || 'root',
-  password: process.env.DB_PASSWORD || '',
-  database: process.env.DB_NAME || 'student_feedback_db'
+  host: process.env.DB_HOST || 'sql7.freesqldatabase.com',
+  user: process.env.DB_USER || 'sql780523',
+  password: process.env.DB_PASSWORD || 'wcvpjli11|',
+  database: process.env.DB_NAME || 'sql7805023'
 };
 
 // Create connection pool
